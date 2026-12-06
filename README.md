@@ -222,7 +222,13 @@ npm run build
 
 ## Demonstração
 
-A demonstração em vídeo e as capturas de tela serão adicionadas após a preparação da apresentação do projeto.
+Capturas da aplicação rodando localmente (frontend React + API FastAPI + PostgreSQL):
+
+<p align="center">
+  <img src="docs/img/lotus-desktop.png" alt="Tela do Lotus no computador: formulário de nova atividade e lista de atividades com status pendente, em andamento e concluída" width="68%">
+  &nbsp;
+  <img src="docs/img/lotus-mobile.png" alt="Tela do Lotus no celular: layout responsivo com o formulário de nova atividade" width="24%">
+</p>
 
 ## Estado atual
 
